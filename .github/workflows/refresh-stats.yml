@@ -39,7 +39,7 @@ jobs:
           }
 
           download "https://github-readme-stats.vercel.app/api?username=cuberhaus&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117" assets/github-stats.svg
-          download "https://github-readme-stats.vercel.app/api/top-langs/?username=cuberhaus&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&hide=jupyter%20notebook" assets/top-langs.svg
+          download "https://github-readme-stats.vercel.app/api/top-langs/?username=cuberhaus&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&hide=jupyter%20notebook,matlab,html,css,clips,pddl,rescript&exclude_repo=ROB,pracpro2,Draculin-Front,SBC_IA,Practica_de_Planificacion,joc_eda,PAR,AS,SpringUnitTesting,subgrup-prop7.1,desastresIA,APA,APA_Practica,MD,MD2,CAIM,ANTLR4_JSBach,projectA,projectA2,hackupc2023" assets/top-langs.svg
 
       - name: Commit changes
         run: |
